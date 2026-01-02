@@ -1,0 +1,19 @@
+<!DOCTYPE html> <!-- Khai báo loại tài liệu là HTML5, giúp browser render đúng chuẩn. -->
+<html lang="en"> <!-- Thẻ gốc của HTML, lang="en" chỉ ngôn ngữ tiếng Anh (có thể đổi thành "vi" nếu muốn). -->
+<head>
+    <meta charset="UTF-8"> <!-- Định nghĩa encoding UTF-8 để hỗ trợ tiếng Việt và ký tự đặc biệt. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Làm trang responsive, phù hợp mobile/desktop. -->
+    <title>Happy New Year 2026</title> <!-- Tiêu đề trang hiển thị trên tab browser. -->
+    <link rel="stylesheet" href="style.css"> <!-- Link đến file CSS để áp dụng style. -->
+</head>
+<body> <!-- Phần thân trang, chứa nội dung hiển thị. -->
+    <div class="container"> <!-- Div wrapper để chứa chữ và canvas, giúp dễ định vị. -->
+        <h1 class="title">Happy new year 2026 <!-- Tiêu đề chính "Happy new year 2026". -->
+            <span class="signature">PHAMVIET</span> <!-- Chữ "PHAMVIET" nhỏ hơn, sẽ được style căn phải dưới góc. -->
+        </h1>
+        <canvas id="fireworksCanvas"></canvas> <!-- Canvas để vẽ pháo hoa bằng JS. -->
+    </div>
+    <audio id="fireworkSound" src="firework_sound.mp3"></audio> <!-- Thẻ audio ẩn, src trỏ đến file MP3, sẽ được JS control. -->
+    <script src="script.js"></script> <!-- Link đến file JS để chạy script animation. -->
+</body>
+</html>

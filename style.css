@@ -1,0 +1,42 @@
+body { /* Style cho body toàn trang. */
+    margin: 0; /* Xóa margin mặc định để full màn hình. */
+    padding: 0; /* Xóa padding. */
+    overflow: hidden; /* Ẩn thanh cuộn nếu animation vượt khung. */
+    background-color: black; /* Nền đen để giống đêm pháo hoa. */
+    font-family: Arial, sans-serif; /* Font chữ đơn giản. */
+}
+
+.container { /* Style cho div wrapper. */
+    position: relative; /* Cho phép định vị absolute con bên trong. */
+    width: 100vw; /* Full chiều rộng màn hình. */
+    height: 100vh; /* Full chiều cao màn hình. */
+}
+
+.title { /* Style cho chữ chính "Happy new year 2026". */
+    position: absolute; /* Định vị absolute để chồng lên canvas. */
+    top: 20%; /* Vị trí từ trên xuống 20% màn hình. */
+    left: 50%; /* Căn giữa ngang. */
+    transform: translate(-50%, -50%); /* Dịch chuyển để chính giữa. */
+    color: gold; /* Màu vàng. */
+    font-size: 4em; /* Kích thước chữ lớn. */
+    text-align: center; /* Căn giữa chữ. */
+    z-index: 10; /* Z-index cao để chồng lên canvas. */
+    margin: 0; /* Xóa margin. */
+}
+
+.signature { /* Style cho chữ "PHAMVIET". */
+    display: block; /* Làm thành block để xuống dòng. */
+    font-size: 0.5em; /* Nhỏ hơn chữ chính (50% kích thước). */
+    text-align: right; /* Căn phải. */
+    margin-top: -0.5em; /* Dịch lên sát dưới "2026" để giống góc phải dưới. */
+    color: gold; /* Màu vàng giống chữ chính. */
+}
+
+#fireworksCanvas { /* Style cho canvas. */
+    position: absolute; /* Định vị absolute để full màn hình. */
+    top: 0; /* Từ trên cùng. */
+    left: 0; /* Từ trái cùng. */
+    width: 100%; /* Full rộng. */
+    height: 100%; /* Full cao. */
+    z-index: 1; /* Z-index thấp để chữ chồng lên. */
+}
